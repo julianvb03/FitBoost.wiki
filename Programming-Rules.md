@@ -1,3 +1,5 @@
+# Programming Conventions and Rules
+
 ## Overview
 
 This section defines the programming conventions and rules that must be followed throughout the project development. These guidelines ensure a smooth development process for all team members involved. The conventions are organized into different sections covering Controllers, Models, Views, and Routes.
@@ -8,39 +10,23 @@ This section defines the programming conventions and rules that must be followed
 
 ## Controllers
 
-- Type Parameters and Return Types
-  - **Always properly type function parameters and return types**
-  - Example: `public function show(int $id): JsonResponse`
-
-- Avoid Reusable Logic
-  - **Controllers are not the place for reusable logic**
-  - Move shared functionality to external utilities, services, or helper classes
-  - **Validations must be handled through `app/Http/Requests`** directory
-  - Keep controllers thin and focused on HTTP request/response handling
-
-- Remove Debug Helpers
-  - **Remove all debugging aids before committing**
-  - This includes: `dd()`, `dump()`, `echo`, `var_dump()`, `print_r()`, etc.
-
-- ViewData Convention
-  - **All information passed from controllers to views must be sent in an associative array called `viewData`**
-
-- Single Responsibility Principle
-  - **Each controller must have well-defined and isolated logic**
-  - A controller like `UserController` should only be responsible for operations on that specific entity
-  - Avoid mixing concerns or handling multiple unrelated entities in one controller
-
-- Exception Handling
-  - **Guarantee application stability and provide detailed error feedback**
-  - Implement proper try-catch blocks where necessary
+- **Type Parameters and Return Types**: Always properly type function parameters and return types
+- **Avoid Reusable Logic**: Move shared functionality to utilities/services, use `app/Http/Requests` for validations
+- **Remove Debug Helpers**: Remove all debugging aids like `dd()`, `dump()`, `echo` before committing
+- **ViewData Convention**: Pass all view information in an associative array called `viewData`
+- **Single Responsibility Principle**: Each controller handles operations for one specific entity only
+- **Exception Handling**: Implement proper try-catch blocks and provide detailed error feedback
 
 ---
 
 ## Models
 
-### Attributes Documentation
-Define class attributes using proper PHPDoc documentation:
+- **Attributes Documentation**: Define class attributes using proper PHPDoc documentation
+- **Primary Key Management**: Avoid using setters for primary keys like `id`, let Eloquent handle them
+- **Timestamp Getters**: Always create getters for `created_at` and `updated_at` timestamps
+- **Eloquent Relationships**: Use built-in methods like `belongsTo`, `hasMany`, `hasOne`, `belongsToMany`
 
+### Example Documentation
 ```php
 /**
  * $this->attributes['id'] - int - contains the primary key
@@ -49,56 +35,22 @@ Define class attributes using proper PHPDoc documentation:
  */
 ```
 
-- Primary Key Management
-  - **Avoid using setters for primary keys like `id`**
-  - Primary keys should be immutable after creation
-
-- Timestamp Getters
-  - **Always create getters for `created_at` and `updated_at` timestamps**
-  - Implement custom formatting methods when needed
-
-- Eloquent Relationships
-  - **Implement relationships using Eloquent's built-in methods**
-  - Use `belongsTo`, `hasMany`, `hasOne`, `belongsToMany`, etc.
-
 ---
 
 ## Views
 
-- Blade Templating Structure
-  - **Create a folder for each entity represented by a controller**
-  - Follow the naming convention: `controllerMethod.blade.php`
-
-- Attribute Access
-  - **Access object attributes via getters**
-  - Example: `$pet->getId()` instead of direct property access
-
-- Layout Inheritance
-  - **All views should extend `layouts.app`**
-  - **Exception**: Admin views must extend `layouts.admin`
-
-- CSS Organization
-  - **Admin-specific styles belong in `admin.css`**
-  - **Application-wide styles belong in `app.css`**
-  - Create a dedicated CSS file for each view that requires custom styling for example `public/css/supplement/index.css`
-
-- Internationalization
-  - **Display text using the `lang()` function for all static content**
-  - **Exception**: When content is extracted from a variable or database
-
-- Dynamic Form Options
-  - **Never hard-code form options in Blade files**
+- **Blade Templating Structure**: Create a folder for each entity, follow naming convention `controllerMethod.blade.php`
+- **Attribute Access**: Access object attributes via getters like `$pet->getId()` instead of direct property access
+- **Layout Inheritance**: All views extend `layouts.app`, admin views extend `layouts.admin`
+- **CSS Organization**: Admin styles in `admin.css`, app-wide in `app.css`, create dedicated CSS files like `public/css/supplement/index.css`
+- **Internationalization**: Use `lang()` function for static content, except when content comes from variables
+- **Dynamic Form Options**: Never hard-code form options, send them from the controller
 
 ---
 
 ## Routes
 
-- Route Naming
-  - **Each route must be associated with a name**
-
-- Controller Association
-  - **Each route must be associated with a controller method**
-
-- No Application Logic
-
-- String-Based References
+- **Route Naming**: Each route must be associated with a name using format `'controllerName.controllerMethod'`
+- **Controller Association**: Each route must be associated with a controller method, avoid anonymous functions
+- **No Application Logic**: Routes must not contain business logic, keep them clean and focused
+- **String-Based References**: Use controller class references like `[UserController::class, 'method']`
