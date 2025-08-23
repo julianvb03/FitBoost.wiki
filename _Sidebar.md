@@ -1,9 +1,8 @@
 ## Deliverables
 
 - [**Deliverable 1:** Project definition](https://github.com/julianvb03/FitBoost/wiki/Deliverable-1)
-- [**Deliverable 2:** Solution design and Preview](#)
 
-## Activities
+## Documentation
 
 - [Team members](#)
 - [Domain Model](#)
