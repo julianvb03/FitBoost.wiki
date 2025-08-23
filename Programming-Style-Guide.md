@@ -1,5 +1,3 @@
-# PHP Style Guide: PSR-12 and Laravel Pint
-
 ## What is a Style Guide?
 
 A programming style guide is a comprehensive document that establishes conventions, rules, and best practices for writing code in a specific programming language. The primary objectives of implementing a style guide are to:
