@@ -4,5 +4,5 @@
 
 ## Documentation
 
-- [Team members](#)
-- [Domain Model](#)
+- [Programming Style Guide](#)
+- [Programming Rules](#)
