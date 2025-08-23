@@ -2,6 +2,8 @@ This section contains information related to an internal tool that the developme
 
 After cloning it, the repository's README.md has all the additional pertinent information for running a project. However, some of the most important and relevant items are also included here to have them at hand during development.
 
+> **⚠️ Important Notice**: Tou need to fill a .env vile correctly if you don't the setup will fail.
+
 ## Common Development Workflow
 
 1. Start the environment: `docker compose up -d`
