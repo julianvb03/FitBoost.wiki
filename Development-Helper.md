@@ -13,6 +13,9 @@ After cloning it, the repository's README.md has all the additional pertinent in
 ## Additional Useful Commands
 
 ```bash
+# Generate the App Key
+docker compose run --rm --user "${UID}:${GID}" artisan key:generate
+
 # Create a new migration
 docker compose run --rm --user "${UID}:${GID}" artisan make:migration create_users_table
 
