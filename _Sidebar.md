@@ -7,3 +7,4 @@
 - [Programming Style Guide](https://github.com/julianvb03/FitBoost/wiki/Programming-Style-Guide)
 - [Programming Rules](https://github.com/julianvb03/FitBoost/wiki/Programming-Rules#)
 - [Git & GitHub Conventions](#)
+- [Development Helper](https://github.com/julianvb03/FitBoost/wiki/Development-Helper)
