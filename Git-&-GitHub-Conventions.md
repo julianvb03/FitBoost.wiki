@@ -28,6 +28,7 @@ Follow the Conventional Commits specification with this format:
 - **database**: Database migrations, seeders
 - **config**: Configuration file changes
 - **api**: API-related changes
+- **global**: For general changes on the structure of the repository
 
 ### Message Guidelines
 - **Use imperative mood**: "Add feature" not "Added feature" or "Adding feature"
