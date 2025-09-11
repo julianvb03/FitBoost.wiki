@@ -18,6 +18,7 @@ Follow the Conventional Commits specification with this format:
 - **refactor**: Code restructuring without changing functionality
 - **test**: Adding or updating tests
 - **chore**: Maintenance tasks, dependency updates, build changes
+- **other**: For changes beyond the scope of the previus
 
 ### Scope Examples
 - **controller**: Changes to controller files
