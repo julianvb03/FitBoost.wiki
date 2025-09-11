@@ -56,4 +56,7 @@ composer require laravel/pint --dev
 
 # Format the current project
 ./vendor/bin/pint
+
+# If you user the helper repository and run the project with docker use
+docker exec laravel_app /var/www/html/vendor/bin/pint
 ```
