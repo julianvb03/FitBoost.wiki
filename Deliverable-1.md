@@ -1,3 +1,21 @@
+# Project Documentation
+
+
+<details>
+  <summary>Click to expand Table of Contents</summary>
+
+1. [Team Logo](#1-team-logo)  
+2. [Verbal Model](#2-verbal-model)  
+   - [Project Scope](#21-project-scope)  
+   - [Involved Actors](#22-involved-actors)  
+   - [Benefits of the Proposal](#23-benefits-of-the-proposal)  
+3. [Class Diagram](#3-class-diagram)  
+4. [Architecture Diagram](#4-architecture-diagram)  
+
+</details>
+
+---
+
 # 1. Team Logo
 
 <div align="center">
@@ -12,22 +30,24 @@ This project aims to develop a specialized e-commerce platform for sports supple
 
 ### 2.1 Project Scope
 The platform will:
- - Offer a variety of fitness supplements.
- - Provide an interactive tool that, based on user data, generates personalized supplement recommendations.
+- Offer a variety of fitness supplements.  
+- Provide an interactive tool that, based on user data, generates personalized supplement recommendations.  
 
 ### 2.2 Involved Actors
- - **Athletes and Fitness Enthusiasts**: Primary users of the platform, who will benefit from personalized supplement recommendations and easy access to a wide range of fitness products.
+- **Athletes and Fitness Enthusiasts**:  
+  Primary users of the platform, who will benefit from personalized supplement recommendations and easy access to a wide range of fitness products.  
 
- - **Internal Team**: Business owners, developers, and designers who manage the platform, ensure its functionality, personalization accuracy, and user experience, while also acting as suppliers by offering a diverse catalog of sports supplements to meet different performance and health goals.
+- **Internal Team**:  
+  Business owners, developers, and designers who manage the platform, ensure its functionality, personalization accuracy, and user experience, while also acting as suppliers by offering a diverse catalog of sports supplements to meet different performance and health goals.  
 
 ### 2.3 Benefits of the Proposal
- - Users will enjoy a seamless shopping experience with tailored supplement suggestions designed to optimize their performance, recovery, and overall fitness journey.
-
- - The platform will position itself as a leader in the sports supplement industry by delivering a unique, data-driven, and user-centric shopping experience.
+- Users will enjoy a seamless shopping experience with tailored supplement suggestions designed to optimize their performance, recovery, and overall fitness journey.  
+- The platform will position itself as a leader in the sports supplement industry by delivering a unique, data-driven, and user-centric shopping experience.  
 
 ---
 
 # 3. Class Diagram
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/21b01141-ce72-4bb8-91c8-4ba8f0c7b21b" 
        alt="Class Diagram" 
@@ -39,12 +59,8 @@ The platform will:
 # 4. Architecture Diagram
 
 <div align="center">
- 
-
-![Topicos Ing Software (5)](https://github.com/user-attachments/assets/87247b6c-cf17-403f-8968-f1d762996271)
-
-
+  
+![Architecture Diagram](https://github.com/user-attachments/assets/87247b6c-cf17-403f-8968-f1d762996271)
 
 </div>
-
 
