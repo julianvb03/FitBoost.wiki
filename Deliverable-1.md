@@ -60,6 +60,9 @@ The platform will:
 
 <div align="center">
   
+![Topicos Ing Software - Symbol Leyend](https://github.com/user-attachments/assets/f6242e0f-8f70-4ff3-bbc2-c9cb7f943799)
+
+
 ![Architecture Diagram](https://github.com/user-attachments/assets/87247b6c-cf17-403f-8968-f1d762996271)
 
 </div>
