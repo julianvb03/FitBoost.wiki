@@ -39,8 +39,11 @@ The platform will:
 # 4. Architecture Diagram
 
 <div align="center">
-  
-![Topicos Ing Software](https://github.com/user-attachments/assets/73aca61c-6f45-4b2d-925a-50bae9f90f35)
+ 
+
+![Topicos Ing Software (5)](https://github.com/user-attachments/assets/87247b6c-cf17-403f-8968-f1d762996271)
+
+
 
 </div>
 
