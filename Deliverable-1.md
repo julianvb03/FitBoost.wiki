@@ -1,9 +1,7 @@
 # 1. Team Logo
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/7ac80eb9-7802-4ad9-adac-b4c496b4c4f0" 
-       alt="StoryMapping" 
-       width="400"/>
+  <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/ee551944-4657-46db-b30f-c7fe4bb94f3d" />
 </div>
 
 ---
@@ -41,10 +39,9 @@ The platform will:
 # 4. Architecture Diagram
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/7ac80eb9-7802-4ad9-adac-b4c496b4c4f0" 
-       alt="Architecture Diagram" 
-       width="600"/>
+  
+![Topicos Ing Software](https://github.com/user-attachments/assets/73aca61c-6f45-4b2d-925a-50bae9f90f35)
+
 </div>
 
-*Lorem ipsum dolor sit amet consectetur adipiscing elit.*
 
