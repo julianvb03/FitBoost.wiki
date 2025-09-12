@@ -19,6 +19,7 @@ Follow the Conventional Commits specification with this format:
 - **test**: Adding or updating tests
 - **chore**: Maintenance tasks, dependency updates, build changes
 - **other**: For changes beyond the scope of the previus
+- **automatization**: For CI/CD and DevOps features
 
 ### Scope Examples
 - **controller**: Changes to controller files
