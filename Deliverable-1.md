@@ -19,7 +19,9 @@
 # 1. Team Logo
 
 <div align="center">
-  <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/ee551944-4657-46db-b30f-c7fe4bb94f3d" />
+  <img src="https://github.com/user-attachments/assets/ee551944-4657-46db-b30f-c7fe4bb94f3d" 
+       alt="Class Diagram" 
+       width="400"/>
 </div>
 
 ---
@@ -47,9 +49,8 @@ The platform will:
 ---
 
 # 3. Class Diagram
-
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/21b01141-ce72-4bb8-91c8-4ba8f0c7b21b" 
+  <img src="https://github.com/user-attachments/assets/44142f11-2e55-4ac8-b41a-6883a0202c48" 
        alt="Class Diagram" 
        width="1000"/>
 </div>
@@ -59,11 +60,16 @@ The platform will:
 # 4. Architecture Diagram
 
 <div align="center">
-  
-![Topicos Ing Software - Symbol Leyend](https://github.com/user-attachments/assets/f6242e0f-8f70-4ff3-bbc2-c9cb7f943799)
+  <img src="https://github.com/user-attachments/assets/87247b6c-cf17-403f-8968-f1d762996271" 
+       alt="Class Diagram" 
+       width="1000"/>
+</div>
 
+<p><br></p>
 
-![Architecture Diagram](https://github.com/user-attachments/assets/87247b6c-cf17-403f-8968-f1d762996271)
-
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f6242e0f-8f70-4ff3-bbc2-c9cb7f943799" 
+       alt="Class Diagram" 
+       width="800"/>
 </div>
 
