@@ -60,10 +60,11 @@ The platform will:
 # 4. Architecture Diagram
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/87247b6c-cf17-403f-8968-f1d762996271" 
+  <img src="https://github.com/user-attachments/assets/9a0be6ea-873c-4403-ad51-2e5680e27e57" 
        alt="Class Diagram" 
        width="1000"/>
 </div>
+
 
 <p><br></p>
 
