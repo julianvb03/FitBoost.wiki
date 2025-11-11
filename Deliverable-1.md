@@ -50,7 +50,7 @@ The platform will:
 
 # 3. Class Diagram
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/d210d2e6-2210-4914-ad3f-5ef0bdf65580" 
+  <img src="https://github.com/user-attachments/assets/e1181d9c-8501-437c-a48c-8db73d3bf676" 
        alt="Class Diagram" 
        width="1000"/>
 </div>
