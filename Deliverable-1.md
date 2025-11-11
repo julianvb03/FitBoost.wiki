@@ -60,7 +60,7 @@ The platform will:
 # 4. Architecture Diagram
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/9a0be6ea-873c-4403-ad51-2e5680e27e57" 
+  <img src="https://github.com/julianvb03/FitBoost/blob/deca2d5232ec7683a0ff20045e6966c51717e0a7/public/assets/Architecture%20Diagram.jpg" 
        alt="Class Diagram" 
        width="1000"/>
 </div>
